@@ -16,13 +16,6 @@
 package org.traccar.api.security;
 
 import com.google.inject.Injector;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.traccar.database.StatisticsManager;
-import org.traccar.helper.SessionHelper;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
-
 import jakarta.annotation.security.PermitAll;
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;
@@ -38,6 +31,12 @@ import java.io.IOException;
 import java.lang.reflect.Method;
 import java.security.GeneralSecurityException;
 import java.util.Date;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.traccar.database.StatisticsManager;
+import org.traccar.helper.SessionHelper;
+import org.traccar.model.User;
+import org.traccar.storage.StorageException;
 
 public class SecurityRequestFilter implements ContainerRequestFilter {
 

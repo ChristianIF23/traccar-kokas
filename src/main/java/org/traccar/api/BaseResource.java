@@ -15,13 +15,12 @@
  */
 package org.traccar.api;
 
-import org.traccar.api.security.PermissionsService;
-import org.traccar.api.security.UserPrincipal;
-import org.traccar.storage.Storage;
-
 import jakarta.inject.Inject;
 import jakarta.ws.rs.core.Context;
 import jakarta.ws.rs.core.SecurityContext;
+import org.traccar.api.security.PermissionsService;
+import org.traccar.api.security.UserPrincipal;
+import org.traccar.storage.Storage;
 
 public class BaseResource {
 

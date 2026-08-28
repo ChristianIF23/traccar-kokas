@@ -16,6 +16,9 @@
 package org.traccar.handler;
 
 import jakarta.inject.Inject;
+import java.util.LinkedList;
+import java.util.List;
+import java.util.Objects;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.traccar.config.Keys;
@@ -26,10 +29,6 @@ import org.traccar.model.Calendar;
 import org.traccar.model.Device;
 import org.traccar.model.Position;
 import org.traccar.session.cache.CacheManager;
-
-import java.util.LinkedList;
-import java.util.List;
-import java.util.Objects;
 
 public class FilterHandler extends BasePositionHandler {
 

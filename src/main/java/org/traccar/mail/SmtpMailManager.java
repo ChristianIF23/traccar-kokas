@@ -16,13 +16,6 @@
  */
 package org.traccar.mail;
 
-import org.traccar.config.Config;
-import org.traccar.config.ConfigKey;
-import org.traccar.config.Keys;
-import org.traccar.database.StatisticsManager;
-import org.traccar.model.User;
-import org.traccar.notification.PropertiesProvider;
-
 import jakarta.mail.BodyPart;
 import jakarta.mail.Message;
 import jakarta.mail.MessagingException;
@@ -39,6 +32,12 @@ import java.util.Properties;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.CompletionException;
 import java.util.concurrent.ExecutorService;
+import org.traccar.config.Config;
+import org.traccar.config.ConfigKey;
+import org.traccar.config.Keys;
+import org.traccar.database.StatisticsManager;
+import org.traccar.model.User;
+import org.traccar.notification.PropertiesProvider;
 
 public final class SmtpMailManager implements MailManager {
 

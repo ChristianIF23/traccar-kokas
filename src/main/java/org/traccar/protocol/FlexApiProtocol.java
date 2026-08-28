@@ -17,14 +17,12 @@ package org.traccar.protocol;
 
 import io.netty.handler.codec.LineBasedFrameDecoder;
 import io.netty.handler.codec.string.StringDecoder;
+import jakarta.inject.Inject;
+import java.nio.charset.StandardCharsets;
 import org.traccar.BaseProtocol;
 import org.traccar.PipelineBuilder;
 import org.traccar.TrackerServer;
 import org.traccar.config.Config;
-
-import java.nio.charset.StandardCharsets;
-
-import jakarta.inject.Inject;
 
 public class FlexApiProtocol extends BaseProtocol {
 

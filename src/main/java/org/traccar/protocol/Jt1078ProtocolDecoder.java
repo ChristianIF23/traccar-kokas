@@ -20,15 +20,14 @@ import io.netty.buffer.CompositeByteBuf;
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
+import jakarta.inject.Inject;
+import java.net.SocketAddress;
 import org.traccar.BaseProtocolDecoder;
 import org.traccar.Protocol;
 import org.traccar.database.DeviceLookupService;
 import org.traccar.helper.BitUtil;
 import org.traccar.media.VideoStreamManager;
 import org.traccar.model.Device;
-
-import jakarta.inject.Inject;
-import java.net.SocketAddress;
 
 public class Jt1078ProtocolDecoder extends BaseProtocolDecoder {
 

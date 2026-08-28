@@ -15,15 +15,13 @@
  */
 package org.traccar.api.resource;
 
-import java.util.List;
-
-import org.traccar.api.SimpleObjectResource;
-import org.traccar.model.Order;
-
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.Path;
 import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
+import java.util.List;
+import org.traccar.api.SimpleObjectResource;
+import org.traccar.model.Order;
 
 @Path("orders")
 @Produces(MediaType.APPLICATION_JSON)

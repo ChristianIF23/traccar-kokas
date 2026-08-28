@@ -17,11 +17,10 @@ package org.traccar.protocol;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
-import org.traccar.BaseProtocolEncoder;
-import org.traccar.model.Command;
-import org.traccar.Protocol;
-
 import java.nio.charset.StandardCharsets;
+import org.traccar.BaseProtocolEncoder;
+import org.traccar.Protocol;
+import org.traccar.model.Command;
 
 public class NoranProtocolEncoder extends BaseProtocolEncoder {
 

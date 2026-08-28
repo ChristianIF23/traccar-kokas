@@ -29,18 +29,17 @@ import io.netty.channel.socket.nio.NioDatagramChannel;
 import io.netty.channel.socket.nio.NioSocketChannel;
 import io.netty.handler.timeout.WriteTimeoutHandler;
 import io.netty.util.concurrent.Future;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.traccar.EventLoopGroupFactory;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
 import java.net.InetSocketAddress;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.TimeUnit;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.traccar.EventLoopGroupFactory;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
 
 @Singleton
 public class NetworkForwarder {

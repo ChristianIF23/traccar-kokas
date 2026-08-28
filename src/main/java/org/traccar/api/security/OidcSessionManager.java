@@ -25,14 +25,6 @@ import com.nimbusds.jose.jwk.ECKey;
 import com.nimbusds.jose.jwk.KeyUse;
 import com.nimbusds.jwt.JWTClaimsSet;
 import com.nimbusds.jwt.SignedJWT;
-import org.apache.commons.codec.binary.Base64;
-import org.traccar.api.signature.CryptoManager;
-import org.traccar.api.signature.TokenManager;
-import org.traccar.config.Config;
-import org.traccar.helper.WebHelper;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
-
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
 import java.net.URI;
@@ -54,6 +46,13 @@ import java.util.concurrent.ConcurrentMap;
 import java.util.concurrent.ThreadLocalRandom;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
+import org.apache.commons.codec.binary.Base64;
+import org.traccar.api.signature.CryptoManager;
+import org.traccar.api.signature.TokenManager;
+import org.traccar.config.Config;
+import org.traccar.helper.WebHelper;
+import org.traccar.model.User;
+import org.traccar.storage.StorageException;
 
 @Singleton
 public class OidcSessionManager {

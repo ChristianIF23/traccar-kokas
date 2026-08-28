@@ -17,6 +17,12 @@ package org.traccar.handler;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
+import java.lang.invoke.MethodHandle;
+import java.util.Date;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 import org.apache.commons.jexl3.JexlBuilder;
 import org.apache.commons.jexl3.JexlEngine;
 import org.apache.commons.jexl3.JexlException;
@@ -32,13 +38,6 @@ import org.traccar.model.Attribute;
 import org.traccar.model.Device;
 import org.traccar.model.Position;
 import org.traccar.session.cache.CacheManager;
-
-import java.lang.invoke.MethodHandle;
-import java.util.Date;
-import java.util.HashMap;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
 
 @Singleton
 public class ComputedAttributesProvider {
@@ -115,8 +114,8 @@ public class ComputedAttributesProvider {
                         }
                     }
                 }
-            } catch (Throwable error) {
-                LOGGER.warn("Attribute reflection error", error);
+            } catch (Exception e) {
+                LOGGER.warn("Attribute reflection error", e);
             }
         });
         return result;

@@ -19,7 +19,6 @@ package org.traccar.geofence;
 import java.text.ParseException;
 import java.util.ArrayList;
 import java.util.List;
-
 import org.traccar.helper.DistanceCalculator;
 
 public class GeofencePolyline extends GeofenceGeometry {

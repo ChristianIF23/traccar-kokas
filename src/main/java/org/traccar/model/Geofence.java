@@ -16,14 +16,13 @@
 package org.traccar.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
+import java.text.ParseException;
 import org.traccar.geofence.GeofenceCircle;
 import org.traccar.geofence.GeofenceGeometry;
 import org.traccar.geofence.GeofencePolygon;
 import org.traccar.geofence.GeofencePolyline;
 import org.traccar.storage.QueryIgnore;
 import org.traccar.storage.StorageName;
-
-import java.text.ParseException;
 
 @StorageName("tc_geofences")
 public class Geofence extends ExtendedModel implements Schedulable {

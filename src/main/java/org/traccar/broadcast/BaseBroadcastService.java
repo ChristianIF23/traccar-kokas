@@ -17,7 +17,6 @@ package org.traccar.broadcast;
 
 import java.util.HashSet;
 import java.util.Set;
-
 import org.traccar.model.BaseModel;
 import org.traccar.model.Device;
 import org.traccar.model.Event;

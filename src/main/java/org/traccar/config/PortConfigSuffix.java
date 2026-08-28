@@ -15,6 +15,9 @@
  */
 package org.traccar.config;
 
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 import org.traccar.BaseProtocol;
 import org.traccar.protocol.AdmProtocol;
 import org.traccar.protocol.AisProtocol;
@@ -48,9 +51,9 @@ import org.traccar.protocol.BstplProtocol;
 import org.traccar.protocol.BwsProtocol;
 import org.traccar.protocol.C2stekProtocol;
 import org.traccar.protocol.CalAmpProtocol;
+import org.traccar.protocol.CarTrackProtocol;
 import org.traccar.protocol.CarcellProtocol;
 import org.traccar.protocol.CarscopProtocol;
-import org.traccar.protocol.CarTrackProtocol;
 import org.traccar.protocol.CastelProtocol;
 import org.traccar.protocol.CautelaProtocol;
 import org.traccar.protocol.CellocatorProtocol;
@@ -144,8 +147,8 @@ import org.traccar.protocol.MeiligaoProtocol;
 import org.traccar.protocol.MeitrackProtocol;
 import org.traccar.protocol.MictrackProtocol;
 import org.traccar.protocol.MilesmateProtocol;
-import org.traccar.protocol.Minifinder2Protocol;
 import org.traccar.protocol.MiniFinderProtocol;
+import org.traccar.protocol.Minifinder2Protocol;
 import org.traccar.protocol.MobilogixProtocol;
 import org.traccar.protocol.MoovboxProtocol;
 import org.traccar.protocol.MotorProtocol;
@@ -153,8 +156,8 @@ import org.traccar.protocol.Mta6Protocol;
 import org.traccar.protocol.MtxProtocol;
 import org.traccar.protocol.MxtProtocol;
 import org.traccar.protocol.NavigilProtocol;
-import org.traccar.protocol.NavisetProtocol;
 import org.traccar.protocol.NavisProtocol;
+import org.traccar.protocol.NavisetProtocol;
 import org.traccar.protocol.NdtpV6Protocol;
 import org.traccar.protocol.NeosProtocol;
 import org.traccar.protocol.NetProtocol;
@@ -210,14 +213,14 @@ import org.traccar.protocol.SatsolProtocol;
 import org.traccar.protocol.SigfoxProtocol;
 import org.traccar.protocol.SiwiProtocol;
 import org.traccar.protocol.SkypatrolProtocol;
-import org.traccar.protocol.SmartcarProtocol;
 import org.traccar.protocol.SmartSoleProtocol;
+import org.traccar.protocol.SmartcarProtocol;
 import org.traccar.protocol.SmokeyProtocol;
 import org.traccar.protocol.SnapperProtocol;
 import org.traccar.protocol.SolarPoweredProtocol;
 import org.traccar.protocol.SpotProtocol;
-import org.traccar.protocol.StarcomProtocol;
 import org.traccar.protocol.StarLinkProtocol;
+import org.traccar.protocol.StarcomProtocol;
 import org.traccar.protocol.StartekProtocol;
 import org.traccar.protocol.StbProtocol;
 import org.traccar.protocol.Stl060Protocol;
@@ -282,10 +285,6 @@ import org.traccar.protocol.Xrb28Protocol;
 import org.traccar.protocol.Xt013Protocol;
 import org.traccar.protocol.Xt2400Protocol;
 import org.traccar.protocol.YwtProtocol;
-
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
 
 public class PortConfigSuffix extends ConfigSuffix<Integer> {
 

@@ -16,7 +16,6 @@
 package org.traccar.session;
 
 import io.netty.channel.Channel;
-
 import java.net.SocketAddress;
 
 public record ConnectionKey(SocketAddress localAddress, SocketAddress remoteAddress) {

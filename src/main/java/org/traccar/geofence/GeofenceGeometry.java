@@ -15,9 +15,8 @@
  */
 package org.traccar.geofence;
 
-import org.traccar.helper.DistanceCalculator;
-
 import java.util.List;
+import org.traccar.helper.DistanceCalculator;
 
 public abstract class GeofenceGeometry {
 

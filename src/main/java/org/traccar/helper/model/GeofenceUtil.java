@@ -15,12 +15,11 @@
  */
 package org.traccar.helper.model;
 
+import java.util.ArrayList;
+import java.util.List;
 import org.traccar.model.Geofence;
 import org.traccar.model.Position;
 import org.traccar.session.cache.CacheManager;
-
-import java.util.ArrayList;
-import java.util.List;
 
 public final class GeofenceUtil {
 

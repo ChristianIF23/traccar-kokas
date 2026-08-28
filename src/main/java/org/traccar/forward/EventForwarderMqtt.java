@@ -15,13 +15,11 @@
  */
 package org.traccar.forward;
 
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-
 import java.util.concurrent.CompletableFuture;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
 
 public class EventForwarderMqtt implements EventForwarder {
 

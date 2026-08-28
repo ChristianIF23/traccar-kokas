@@ -15,15 +15,13 @@
  */
 package org.traccar.forward;
 
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-
 import jakarta.ws.rs.client.Client;
 import jakarta.ws.rs.client.Entity;
 import jakarta.ws.rs.client.InvocationCallback;
 import jakarta.ws.rs.core.Response;
-
 import java.util.concurrent.CompletableFuture;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
 
 public class EventForwarderJson implements EventForwarder {
 

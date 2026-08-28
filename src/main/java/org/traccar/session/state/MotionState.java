@@ -15,10 +15,9 @@
  */
 package org.traccar.session.state;
 
+import java.util.Date;
 import org.traccar.model.Device;
 import org.traccar.model.Event;
-
-import java.util.Date;
 
 public class MotionState {
 

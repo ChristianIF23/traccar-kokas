@@ -19,18 +19,17 @@ import io.netty.channel.Channel;
 import io.netty.handler.codec.http.FullHttpRequest;
 import io.netty.handler.codec.http.HttpResponseStatus;
 import io.netty.handler.codec.http.QueryStringDecoder;
+import java.net.SocketAddress;
+import java.util.List;
+import java.util.Map;
+import java.util.regex.Pattern;
 import org.traccar.BaseHttpProtocolDecoder;
-import org.traccar.session.DeviceSession;
 import org.traccar.Protocol;
 import org.traccar.helper.DateBuilder;
 import org.traccar.helper.Parser;
 import org.traccar.helper.PatternBuilder;
 import org.traccar.model.Position;
-
-import java.net.SocketAddress;
-import java.util.List;
-import java.util.Map;
-import java.util.regex.Pattern;
+import org.traccar.session.DeviceSession;
 
 public class OpenGtsProtocolDecoder extends BaseHttpProtocolDecoder {
 

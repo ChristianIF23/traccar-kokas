@@ -16,14 +16,13 @@
  */
 package org.traccar.helper;
 
+import jakarta.inject.Inject;
+import jakarta.servlet.http.HttpServletRequest;
 import java.beans.Introspector;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.util.Date;
 import java.util.List;
-
-import jakarta.inject.Inject;
-import jakarta.servlet.http.HttpServletRequest;
 import org.apache.commons.lang3.StringUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

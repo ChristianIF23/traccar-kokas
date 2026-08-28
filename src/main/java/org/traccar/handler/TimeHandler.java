@@ -16,17 +16,16 @@
 package org.traccar.handler;
 
 import jakarta.inject.Inject;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.model.AttributeUtil;
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
-
 import java.time.Duration;
 import java.util.Arrays;
 import java.util.Date;
 import java.util.HashSet;
 import java.util.Set;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
+import org.traccar.helper.model.AttributeUtil;
+import org.traccar.model.Position;
+import org.traccar.session.cache.CacheManager;
 
 public class TimeHandler extends BasePositionHandler {
 

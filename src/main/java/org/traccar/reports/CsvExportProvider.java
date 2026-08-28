@@ -15,21 +15,7 @@
  */
 package org.traccar.reports;
 
-import org.traccar.api.security.PermissionsService;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.model.PositionUtil;
-import org.traccar.helper.model.UserUtil;
-import org.traccar.model.Geofence;
-import org.traccar.model.Position;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-
 import jakarta.inject.Inject;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
-
 import java.io.OutputStream;
 import java.io.PrintWriter;
 import java.time.format.DateTimeFormatter;
@@ -39,6 +25,18 @@ import java.util.List;
 import java.util.Objects;
 import java.util.function.Function;
 import java.util.stream.Collectors;
+import org.traccar.api.security.PermissionsService;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
+import org.traccar.helper.model.PositionUtil;
+import org.traccar.helper.model.UserUtil;
+import org.traccar.model.Geofence;
+import org.traccar.model.Position;
+import org.traccar.storage.Storage;
+import org.traccar.storage.StorageException;
+import org.traccar.storage.query.Columns;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Request;
 
 public class CsvExportProvider {
 

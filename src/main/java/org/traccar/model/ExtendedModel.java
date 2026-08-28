@@ -16,7 +16,6 @@
 package org.traccar.model;
 
 import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
-
 import java.util.Map;
 
 public class ExtendedModel extends BaseModel {

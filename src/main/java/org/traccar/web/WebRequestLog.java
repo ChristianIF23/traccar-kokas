@@ -15,6 +15,8 @@
  */
 package org.traccar.web;
 
+import java.util.Locale;
+import java.util.TimeZone;
 import org.eclipse.jetty.server.Request;
 import org.eclipse.jetty.server.RequestLog;
 import org.eclipse.jetty.server.Response;
@@ -22,9 +24,6 @@ import org.eclipse.jetty.server.Session;
 import org.eclipse.jetty.util.DateCache;
 import org.eclipse.jetty.util.component.ContainerLifeCycle;
 import org.traccar.helper.SessionHelper;
-
-import java.util.Locale;
-import java.util.TimeZone;
 
 public class WebRequestLog extends ContainerLifeCycle implements RequestLog {
 
@@ -52,7 +51,9 @@ public class WebRequestLog extends ContainerLifeCycle implements RequestLog {
                     request.getConnectionMetaData().getProtocol(),
                     response.getStatus(),
                     Response.getContentBytesWritten(response)));
-        } catch (Throwable ignored) {}
+        } catch (Exception ignored) {
+    // ignore
+}
     }
 
 }

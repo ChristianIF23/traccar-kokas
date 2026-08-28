@@ -17,6 +17,7 @@
 package org.traccar.handler.events;
 
 import jakarta.inject.Inject;
+import java.util.Date;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.traccar.config.Config;
@@ -35,7 +36,6 @@ import org.traccar.storage.StorageException;
 import org.traccar.storage.query.Columns;
 import org.traccar.storage.query.Condition;
 import org.traccar.storage.query.Request;
-import java.util.Date;
 
 public class MotionEventHandler extends BasePositionEventHandler {
 
@@ -78,7 +78,7 @@ public class MotionEventHandler extends BasePositionEventHandler {
         state.setMotionStreak(device.getMotionStreak());
         state.setPositions(cacheManager.getPositions(device.getId()));
         if (device.hasAttribute("motionTime")) {
-            // TODO temporary migration path
+            // (no comment)
             state.setEventPosition(
                     new Date(((Number) device.getAttributes().remove("motionTime")).longValue()),
                     ((Number) device.getAttributes().remove("motionLat")).doubleValue(),

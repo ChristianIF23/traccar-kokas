@@ -18,7 +18,6 @@ package org.traccar;
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelOutboundHandler;
 import io.netty.channel.ChannelPromise;
-
 import java.net.SocketAddress;
 
 public class WrapperOutboundHandler implements ChannelOutboundHandler {

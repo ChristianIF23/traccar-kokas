@@ -21,6 +21,10 @@ import jakarta.ws.rs.Path;
 import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.QueryParam;
 import jakarta.ws.rs.core.MediaType;
+import java.util.Date;
+import java.util.Map;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
 import org.traccar.api.BaseResource;
 import org.traccar.model.Action;
 import org.traccar.model.User;
@@ -29,11 +33,6 @@ import org.traccar.storage.query.Columns;
 import org.traccar.storage.query.Condition;
 import org.traccar.storage.query.Order;
 import org.traccar.storage.query.Request;
-
-import java.util.Map;
-import java.util.Date;
-import java.util.stream.Collectors;
-import java.util.stream.Stream;
 
 @Path("audit")
 @Produces(MediaType.APPLICATION_JSON)

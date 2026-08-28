@@ -1,12 +1,11 @@
 package org.traccar.geofence;
 
-import org.junit.jupiter.api.Test;
-
-import java.text.ParseException;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.text.ParseException;
+import org.junit.jupiter.api.Test;
 
 public class GeofencePolygonTest {
 
@@ -38,7 +37,7 @@ public class GeofencePolygonTest {
         assertTrue(geofenceGeometry.intersectsSegment(55.7520, 37.61915, 55.7560, 37.61915));
         assertFalse(geofenceGeometry.intersectsSegment(55.76, 37.61915, 55.77, 37.61915));
     }
-    
+
     @Test
     public void testContainsPolygon180() throws ParseException {
         GeofenceGeometry geofenceGeometry = new GeofencePolygon(
@@ -47,7 +46,7 @@ public class GeofencePolygonTest {
         assertTrue(geofenceGeometry.containsPoint(66.9015, 179.991));
         assertFalse(geofenceGeometry.containsPoint(66.8368, -179.8792));
     }
-    
+
     @Test
     public void testContainsPolygon0() throws ParseException {
         GeofenceGeometry geofenceGeometry = new GeofencePolygon(

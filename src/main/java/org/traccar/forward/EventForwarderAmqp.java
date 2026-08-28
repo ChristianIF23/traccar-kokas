@@ -16,14 +16,12 @@
 package org.traccar.forward;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-
+import java.io.IOException;
+import java.util.concurrent.CompletableFuture;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
-
-import java.io.IOException;
-import java.util.concurrent.CompletableFuture;
 
 public class EventForwarderAmqp implements EventForwarder {
 

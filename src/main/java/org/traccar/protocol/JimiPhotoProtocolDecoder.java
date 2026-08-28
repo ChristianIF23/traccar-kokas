@@ -31,17 +31,16 @@ import io.netty.handler.codec.http.multipart.HttpPostRequestDecoder;
 import jakarta.json.Json;
 import jakarta.json.JsonObject;
 import jakarta.json.JsonObjectBuilder;
-import org.traccar.BaseHttpProtocolDecoder;
-import org.traccar.NetworkMessage;
-import org.traccar.Protocol;
-import org.traccar.session.DeviceSession;
-import org.traccar.model.Position;
-
 import java.io.StringReader;
 import java.net.SocketAddress;
 import java.nio.charset.StandardCharsets;
 import java.util.Date;
 import java.util.List;
+import org.traccar.BaseHttpProtocolDecoder;
+import org.traccar.NetworkMessage;
+import org.traccar.Protocol;
+import org.traccar.model.Position;
+import org.traccar.session.DeviceSession;
 
 public class JimiPhotoProtocolDecoder extends BaseHttpProtocolDecoder {
 

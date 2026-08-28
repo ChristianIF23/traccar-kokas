@@ -1,6 +1,14 @@
 package org.traccar;
 
+import static org.mockito.ArgumentMatchers.anyLong;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.any;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.when;
+
 import io.netty.channel.Channel;
+import java.net.SocketAddress;
+import java.util.HashSet;
 import org.traccar.config.Config;
 import org.traccar.database.CommandsManager;
 import org.traccar.database.MediaManager;
@@ -9,15 +17,6 @@ import org.traccar.model.Device;
 import org.traccar.session.ConnectionManager;
 import org.traccar.session.DeviceSession;
 import org.traccar.session.cache.CacheManager;
-
-import java.net.SocketAddress;
-import java.util.HashSet;
-
-import static org.mockito.ArgumentMatchers.anyLong;
-import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.any;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
 
 public class BaseTest {
 

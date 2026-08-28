@@ -16,8 +16,9 @@
 package org.traccar.protocol;
 
 import io.netty.channel.Channel;
+import java.net.SocketAddress;
+import java.util.regex.Pattern;
 import org.traccar.BaseProtocolDecoder;
-import org.traccar.session.DeviceSession;
 import org.traccar.NetworkMessage;
 import org.traccar.Protocol;
 import org.traccar.helper.Checksum;
@@ -28,9 +29,7 @@ import org.traccar.helper.PatternBuilder;
 import org.traccar.model.CellTower;
 import org.traccar.model.Network;
 import org.traccar.model.Position;
-
-import java.net.SocketAddress;
-import java.util.regex.Pattern;
+import org.traccar.session.DeviceSession;
 
 public class L100ProtocolDecoder extends BaseProtocolDecoder {
 

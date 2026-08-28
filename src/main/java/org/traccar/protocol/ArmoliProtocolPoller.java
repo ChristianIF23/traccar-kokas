@@ -16,10 +16,9 @@
 package org.traccar.protocol;
 
 import io.netty.channel.Channel;
+import java.net.SocketAddress;
 import org.traccar.BaseProtocolPoller;
 import org.traccar.Protocol;
-
-import java.net.SocketAddress;
 
 public class ArmoliProtocolPoller extends BaseProtocolPoller {
 

@@ -15,11 +15,10 @@
  */
 package org.traccar.schedule;
 
-import org.traccar.session.ConnectionManager;
-
 import jakarta.inject.Inject;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
+import org.traccar.session.ConnectionManager;
 
 public class TaskWebSocketKeepalive implements ScheduleTask {
 

@@ -15,15 +15,14 @@
  */
 package org.traccar.speedlimit;
 
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.UnitsConverter;
-
 import jakarta.json.JsonArray;
 import jakarta.json.JsonObject;
 import jakarta.ws.rs.client.AsyncInvoker;
 import jakarta.ws.rs.client.Client;
 import jakarta.ws.rs.client.InvocationCallback;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
+import org.traccar.helper.UnitsConverter;
 
 public class OverpassSpeedLimitProvider implements SpeedLimitProvider {
 

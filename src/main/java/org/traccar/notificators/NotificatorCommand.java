@@ -15,6 +15,9 @@
  */
 package org.traccar.notificators;
 
+import jakarta.inject.Inject;
+import jakarta.inject.Singleton;
+import java.util.concurrent.CompletableFuture;
 import org.traccar.database.CommandsManager;
 import org.traccar.model.Command;
 import org.traccar.model.Event;
@@ -26,10 +29,6 @@ import org.traccar.storage.Storage;
 import org.traccar.storage.query.Columns;
 import org.traccar.storage.query.Condition;
 import org.traccar.storage.query.Request;
-
-import jakarta.inject.Inject;
-import jakarta.inject.Singleton;
-import java.util.concurrent.CompletableFuture;
 
 @Singleton
 public class NotificatorCommand extends Notificator {

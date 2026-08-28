@@ -15,13 +15,12 @@
  */
 package org.traccar.api;
 
-import org.traccar.helper.DateUtil;
-
 import jakarta.ws.rs.ext.ParamConverter;
 import jakarta.ws.rs.ext.ParamConverterProvider;
 import java.lang.annotation.Annotation;
 import java.lang.reflect.Type;
 import java.util.Date;
+import org.traccar.helper.DateUtil;
 
 public class DateParameterConverterProvider implements ParamConverterProvider {
 

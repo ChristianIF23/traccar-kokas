@@ -15,13 +15,12 @@
  */
 package org.traccar.mail;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.traccar.model.User;
-
 import jakarta.mail.MessagingException;
 import jakarta.mail.internet.MimeBodyPart;
 import java.util.concurrent.CompletableFuture;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.traccar.model.User;
 
 public class LogMailManager implements MailManager {
 

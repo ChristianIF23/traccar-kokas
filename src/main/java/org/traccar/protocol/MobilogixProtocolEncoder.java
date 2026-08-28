@@ -15,12 +15,11 @@
  */
 package org.traccar.protocol;
 
+import java.util.Date;
 import org.traccar.Protocol;
 import org.traccar.StringProtocolEncoder;
 import org.traccar.helper.DateUtil;
 import org.traccar.model.Command;
-
-import java.util.Date;
 
 public class MobilogixProtocolEncoder extends StringProtocolEncoder {
 

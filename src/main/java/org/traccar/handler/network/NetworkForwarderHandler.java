@@ -20,11 +20,10 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelInboundHandlerAdapter;
 import io.netty.channel.socket.DatagramChannel;
 import io.netty.channel.socket.DatagramPacket;
-import org.traccar.forward.NetworkForwarder;
-
 import jakarta.inject.Inject;
 import java.net.InetSocketAddress;
 import java.net.SocketAddress;
+import org.traccar.forward.NetworkForwarder;
 
 public class NetworkForwarderHandler extends ChannelInboundHandlerAdapter {
 

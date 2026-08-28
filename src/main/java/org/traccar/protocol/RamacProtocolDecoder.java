@@ -21,17 +21,16 @@ import io.netty.handler.codec.http.FullHttpRequest;
 import io.netty.handler.codec.http.HttpResponseStatus;
 import jakarta.json.Json;
 import jakarta.json.JsonObject;
-import org.traccar.BaseHttpProtocolDecoder;
-import org.traccar.Protocol;
-import org.traccar.helper.DateUtil;
-import org.traccar.model.Position;
-import org.traccar.session.DeviceSession;
-
 import java.io.StringReader;
 import java.net.SocketAddress;
 import java.nio.charset.StandardCharsets;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
+import org.traccar.BaseHttpProtocolDecoder;
+import org.traccar.Protocol;
+import org.traccar.helper.DateUtil;
+import org.traccar.model.Position;
+import org.traccar.session.DeviceSession;
 
 public class RamacProtocolDecoder extends BaseHttpProtocolDecoder {
 

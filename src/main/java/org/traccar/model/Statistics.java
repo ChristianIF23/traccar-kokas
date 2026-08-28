@@ -15,10 +15,9 @@
  */
 package org.traccar.model;
 
-import org.traccar.storage.StorageName;
-
 import java.util.Date;
 import java.util.Map;
+import org.traccar.storage.StorageName;
 
 @StorageName("tc_statistics")
 public class Statistics extends ExtendedModel {

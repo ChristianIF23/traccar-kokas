@@ -15,12 +15,11 @@
  */
 package org.traccar.session.cache;
 
-import org.traccar.model.BaseModel;
-
 import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Stream;
+import org.traccar.model.BaseModel;
 
 public class CacheNode {
 

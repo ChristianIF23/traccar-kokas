@@ -15,16 +15,6 @@
  */
 package org.traccar.api.resource;
 
-import org.traccar.api.BaseResource;
-import org.traccar.api.signature.TokenManager;
-import org.traccar.mail.MailManager;
-import org.traccar.model.User;
-import org.traccar.notification.TextTemplateFormatter;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
-
 import jakarta.annotation.security.PermitAll;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Consumes;
@@ -38,6 +28,15 @@ import java.io.IOException;
 import java.security.GeneralSecurityException;
 import java.util.Locale;
 import java.util.concurrent.ExecutionException;
+import org.traccar.api.BaseResource;
+import org.traccar.api.signature.TokenManager;
+import org.traccar.mail.MailManager;
+import org.traccar.model.User;
+import org.traccar.notification.TextTemplateFormatter;
+import org.traccar.storage.StorageException;
+import org.traccar.storage.query.Columns;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Request;
 
 @Path("password")
 @Produces(MediaType.APPLICATION_JSON)

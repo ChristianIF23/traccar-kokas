@@ -18,6 +18,8 @@ package org.traccar.protocol;
 import io.netty.handler.codec.mqtt.MqttPublishMessage;
 import jakarta.json.Json;
 import jakarta.json.JsonObject;
+import java.time.ZoneId;
+import java.time.format.DateTimeFormatter;
 import org.apache.kafka.common.utils.ByteBufferInputStream;
 import org.traccar.BaseMqttProtocolDecoder;
 import org.traccar.Protocol;
@@ -25,9 +27,6 @@ import org.traccar.helper.DateUtil;
 import org.traccar.helper.UnitsConverter;
 import org.traccar.model.Position;
 import org.traccar.session.DeviceSession;
-
-import java.time.ZoneId;
-import java.time.format.DateTimeFormatter;
 
 public class PuiProtocolDecoder extends BaseMqttProtocolDecoder {
 

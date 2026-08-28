@@ -18,16 +18,14 @@ package org.traccar.protocol;
 import io.netty.handler.codec.LineBasedFrameDecoder;
 import io.netty.handler.codec.string.StringDecoder;
 import io.netty.handler.codec.string.StringEncoder;
+import jakarta.inject.Inject;
+import java.nio.charset.StandardCharsets;
 import org.traccar.BaseProtocol;
 import org.traccar.PipelineBuilder;
 import org.traccar.TrackerServer;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
 import org.traccar.model.Command;
-
-import java.nio.charset.StandardCharsets;
-
-import jakarta.inject.Inject;
 
 public class WialonProtocol extends BaseProtocol {
 

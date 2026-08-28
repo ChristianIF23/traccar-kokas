@@ -15,15 +15,14 @@
  */
 package org.traccar.geofence;
 
+import java.text.ParseException;
+import java.util.ArrayList;
+import java.util.List;
 import org.locationtech.spatial4j.context.SpatialContext;
 import org.locationtech.spatial4j.context.jts.JtsSpatialContextFactory;
 import org.locationtech.spatial4j.distance.DistanceUtils;
 import org.locationtech.spatial4j.shape.ShapeFactory;
 import org.locationtech.spatial4j.shape.jts.JtsShapeFactory;
-
-import java.text.ParseException;
-import java.util.ArrayList;
-import java.util.List;
 
 public class GeofencePolygon extends GeofenceGeometry {
 

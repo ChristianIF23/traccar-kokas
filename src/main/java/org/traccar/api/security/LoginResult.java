@@ -1,8 +1,7 @@
 package org.traccar.api.security;
 
-import org.traccar.model.User;
-
 import java.util.Date;
+import org.traccar.model.User;
 
 public class LoginResult {
 

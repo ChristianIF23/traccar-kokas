@@ -1,13 +1,12 @@
 package org.traccar.handler;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+import java.util.Date;
 import org.junit.jupiter.api.Test;
 import org.traccar.config.Config;
 import org.traccar.model.Attribute;
 import org.traccar.model.Position;
-
-import java.util.Date;
-
-import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class ComputedAttributesProviderTest {
 

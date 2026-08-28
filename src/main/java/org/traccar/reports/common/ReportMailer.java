@@ -15,19 +15,18 @@
  */
 package org.traccar.reports.common;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.traccar.api.security.PermissionsService;
-import org.traccar.mail.MailManager;
-import org.traccar.model.User;
-import org.traccar.notification.TextTemplateFormatter;
-
 import jakarta.activation.DataHandler;
 import jakarta.inject.Inject;
 import jakarta.mail.internet.MimeBodyPart;
 import jakarta.mail.util.ByteArrayDataSource;
 import java.io.ByteArrayOutputStream;
 import java.util.concurrent.ExecutorService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.traccar.api.security.PermissionsService;
+import org.traccar.mail.MailManager;
+import org.traccar.model.User;
+import org.traccar.notification.TextTemplateFormatter;
 
 public class ReportMailer {
 

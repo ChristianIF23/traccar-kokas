@@ -16,10 +16,9 @@
 package org.traccar.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import org.traccar.session.ConnectionKey;
-
 import java.net.InetSocketAddress;
 import java.net.SocketAddress;
+import org.traccar.session.ConnectionKey;
 
 public class LogRecord {
 

@@ -17,15 +17,6 @@
 package org.traccar.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import net.fortuna.ical4j.data.CalendarBuilder;
-import net.fortuna.ical4j.data.ParserException;
-import net.fortuna.ical4j.model.Component;
-import net.fortuna.ical4j.model.Content;
-import net.fortuna.ical4j.model.Period;
-import net.fortuna.ical4j.model.component.VEvent;
-import org.traccar.storage.QueryIgnore;
-import org.traccar.storage.StorageName;
-
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.time.Duration;
@@ -40,6 +31,14 @@ import java.time.temporal.Temporal;
 import java.util.Date;
 import java.util.Set;
 import java.util.stream.Collectors;
+import net.fortuna.ical4j.data.CalendarBuilder;
+import net.fortuna.ical4j.data.ParserException;
+import net.fortuna.ical4j.model.Component;
+import net.fortuna.ical4j.model.Content;
+import net.fortuna.ical4j.model.Period;
+import net.fortuna.ical4j.model.component.VEvent;
+import org.traccar.storage.QueryIgnore;
+import org.traccar.storage.StorageName;
 
 @StorageName("tc_calendars")
 public class Calendar extends ExtendedModel {

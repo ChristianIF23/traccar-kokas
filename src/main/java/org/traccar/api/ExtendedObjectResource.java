@@ -16,6 +16,11 @@
  */
 package org.traccar.api;
 
+import jakarta.ws.rs.GET;
+import jakarta.ws.rs.QueryParam;
+import java.util.LinkedList;
+import java.util.List;
+import java.util.stream.Stream;
 import org.traccar.model.BaseModel;
 import org.traccar.model.Device;
 import org.traccar.model.Group;
@@ -25,12 +30,6 @@ import org.traccar.storage.query.Columns;
 import org.traccar.storage.query.Condition;
 import org.traccar.storage.query.Order;
 import org.traccar.storage.query.Request;
-
-import jakarta.ws.rs.GET;
-import jakarta.ws.rs.QueryParam;
-import java.util.LinkedList;
-import java.util.List;
-import java.util.stream.Stream;
 
 public class ExtendedObjectResource<T extends BaseModel> extends BaseObjectResource<T> {
 

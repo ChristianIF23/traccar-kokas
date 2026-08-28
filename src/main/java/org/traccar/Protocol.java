@@ -16,10 +16,9 @@
 package org.traccar;
 
 import io.netty.channel.Channel;
-import org.traccar.model.Command;
-
 import java.net.SocketAddress;
 import java.util.Collection;
+import org.traccar.model.Command;
 
 public interface Protocol {
 

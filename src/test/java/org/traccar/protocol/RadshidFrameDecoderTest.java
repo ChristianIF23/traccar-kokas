@@ -2,10 +2,9 @@ package org.traccar.protocol;
 
 import io.netty.channel.embedded.EmbeddedChannel;
 import io.netty.handler.codec.LengthFieldBasedFrameDecoder;
+import java.nio.ByteOrder;
 import org.junit.jupiter.api.Test;
 import org.traccar.ProtocolTest;
-
-import java.nio.ByteOrder;
 
 public class RadshidFrameDecoderTest extends ProtocolTest {
 

@@ -16,7 +16,6 @@
 package org.traccar.helper;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-
 import jakarta.inject.Inject;
 import jakarta.ws.rs.ext.ContextResolver;
 

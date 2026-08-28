@@ -1,23 +1,22 @@
 package org.traccar.handler.events;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+
+import java.util.ArrayList;
+import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.traccar.BaseTest;
 import org.traccar.model.Event;
 import org.traccar.model.Position;
 
-import java.util.ArrayList;
-import java.util.List;
-
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertFalse;
-
 public class CommandResultEventHandlerTest extends BaseTest {
 
     @Test
     public void testCommandResultEventHandler() throws Exception {
-        
+
         CommandResultEventHandler commandResultEventHandler = new CommandResultEventHandler();
-        
+
         Position position = new Position();
         position.set(Position.KEY_RESULT, "Test Result");
         List<Event> events = new ArrayList<>();

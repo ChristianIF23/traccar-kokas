@@ -21,14 +21,13 @@ import jakarta.inject.Singleton;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import org.traccar.api.security.OidcSessionManager;
-import org.traccar.config.Config;
-import org.traccar.helper.WebHelper;
-
 import java.io.IOException;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import org.traccar.api.security.OidcSessionManager;
+import org.traccar.config.Config;
+import org.traccar.helper.WebHelper;
 
 @Singleton
 public class WellKnownServlet extends HttpServlet {

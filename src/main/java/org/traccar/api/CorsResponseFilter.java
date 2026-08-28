@@ -16,15 +16,14 @@
 package org.traccar.api;
 
 import io.netty.handler.codec.http.HttpHeaderNames;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
 import jakarta.ws.rs.container.ContainerRequestContext;
 import jakarta.ws.rs.container.ContainerResponseContext;
 import jakarta.ws.rs.container.ContainerResponseFilter;
 import java.io.IOException;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
 
 @Singleton
 public class CorsResponseFilter implements ContainerResponseFilter {

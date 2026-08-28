@@ -16,11 +16,10 @@
 package org.traccar.protocol;
 
 import io.netty.buffer.Unpooled;
+import java.nio.charset.StandardCharsets;
 import org.traccar.BaseProtocolEncoder;
 import org.traccar.Protocol;
 import org.traccar.model.Command;
-
-import java.nio.charset.StandardCharsets;
 
 public class NavisProtocolEncoder extends BaseProtocolEncoder {
 

@@ -21,17 +21,16 @@ import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelInboundHandlerAdapter;
 import io.netty.util.ReferenceCountUtil;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.handler.network.AcknowledgementHandler;
-import org.traccar.helper.DataConverter;
-import org.traccar.model.Position;
-
 import jakarta.inject.Inject;
 import java.net.SocketAddress;
 import java.nio.charset.StandardCharsets;
 import java.util.Collection;
 import java.util.List;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
+import org.traccar.handler.network.AcknowledgementHandler;
+import org.traccar.helper.DataConverter;
+import org.traccar.model.Position;
 
 public abstract class ExtendedObjectDecoder extends ChannelInboundHandlerAdapter {
 

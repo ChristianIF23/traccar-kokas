@@ -1,19 +1,18 @@
 package org.traccar.calendar;
 
-import net.fortuna.ical4j.data.ParserException;
-import org.junit.jupiter.api.Test;
-import org.traccar.model.Calendar;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
 import java.text.DateFormat;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.time.Instant;
-
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertNotEquals;
-import static org.junit.jupiter.api.Assertions.assertTrue;
+import net.fortuna.ical4j.data.ParserException;
+import org.junit.jupiter.api.Test;
+import org.traccar.model.Calendar;
 
 public class CalendarTest {
 

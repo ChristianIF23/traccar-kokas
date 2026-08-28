@@ -1,17 +1,5 @@
 package org.traccar.handler.events;
 
-import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.model.Event;
-import org.traccar.model.Maintenance;
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
-
-import java.util.ArrayList;
-import java.util.Date;
-import java.util.List;
-import java.util.Set;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.ArgumentMatchers.anyLong;
@@ -19,8 +7,19 @@ import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+import java.util.Set;
+import org.junit.jupiter.api.Test;
+import org.traccar.BaseTest;
+import org.traccar.model.Event;
+import org.traccar.model.Maintenance;
+import org.traccar.model.Position;
+import org.traccar.session.cache.CacheManager;
+
 public class MaintenanceEventHandlerTest extends BaseTest {
-    
+
     @Test
     public void testMaintenanceEventHandler() {
         Position lastPosition = new Position();
@@ -38,13 +37,13 @@ public class MaintenanceEventHandlerTest extends BaseTest {
         var cacheManager = mock(CacheManager.class);
         when(cacheManager.getDeviceObjects(anyLong(), eq(Maintenance.class))).thenReturn(maintenances);
         when(cacheManager.getPosition(anyLong())).thenReturn(lastPosition);
-        MaintenanceEventHandler eventHandler = new MaintenanceEventHandler(cacheManager);        
+        MaintenanceEventHandler eventHandler = new MaintenanceEventHandler(cacheManager);
 
         when(maintenance.getStart()).thenReturn(10000.0);
         when(maintenance.getPeriod()).thenReturn(2000.0);
 
         List<Event> events = new ArrayList<>();
- 
+
         lastPosition.set(Position.KEY_TOTAL_DISTANCE, 1999);
         position.set(Position.KEY_TOTAL_DISTANCE, 2001);
         eventHandler.analyzePosition(position, events::add);

@@ -15,6 +15,16 @@
  */
 package org.traccar.storage;
 
+import java.lang.invoke.MethodHandle;
+import java.util.Collection;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicLong;
+import java.util.stream.Stream;
 import org.traccar.helper.ReflectionCache;
 import org.traccar.model.BaseModel;
 import org.traccar.model.Device;
@@ -27,17 +37,6 @@ import org.traccar.model.Server;
 import org.traccar.storage.query.Condition;
 import org.traccar.storage.query.Order;
 import org.traccar.storage.query.Request;
-
-import java.lang.invoke.MethodHandle;
-import java.util.Collection;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Locale;
-import java.util.Map;
-import java.util.Set;
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.atomic.AtomicLong;
-import java.util.stream.Stream;
 
 public class MemoryStorage extends Storage {
 
@@ -193,7 +192,7 @@ public class MemoryStorage extends Storage {
         MethodHandle handle = ReflectionCache.getProperties(object.getClass(), "get").get(key).handle();
         try {
             return handle.invokeExact(object);
-        } catch (Throwable e) {
+        } catch (Exception e) {
             throw new RuntimeException(e);
         }
     }
@@ -237,7 +236,7 @@ public class MemoryStorage extends Storage {
                 for (Object object : items) {
                     setter.invokeExact(object, value);
                 }
-            } catch (Throwable e) {
+            } catch (Exception e) {
                 throw new RuntimeException(e);
             }
         }

@@ -1,18 +1,18 @@
 package org.traccar.protocol;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 import org.junit.jupiter.api.Test;
 import org.traccar.ProtocolTest;
 import org.traccar.model.Position;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-
 public class GatorProtocolDecoderTest extends ProtocolTest {
-    
+
     @Test
     public void testDecodeId() {
-        
+
         assertEquals("3512345006", GatorProtocolDecoder.decodeId(12, 162, 50, 134));
-        
+
     }
 
     @Test

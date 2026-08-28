@@ -1,10 +1,10 @@
 package org.traccar.protocol;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 import io.netty.buffer.Unpooled;
 import org.junit.jupiter.api.Test;
 import org.traccar.ProtocolTest;
-
-import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class PacificTrackProtocolDecoderTest extends ProtocolTest {
 

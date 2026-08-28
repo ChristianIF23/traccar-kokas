@@ -23,6 +23,7 @@ import io.netty.channel.ChannelInitializer;
 import io.netty.channel.ChannelOutboundHandler;
 import io.netty.channel.ChannelPipeline;
 import io.netty.handler.timeout.IdleStateHandler;
+import java.util.Map;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
 import org.traccar.handler.network.AcknowledgementHandler;
@@ -32,8 +33,6 @@ import org.traccar.handler.network.NetworkMessageHandler;
 import org.traccar.handler.network.OpenChannelHandler;
 import org.traccar.handler.network.RemoteAddressHandler;
 import org.traccar.handler.network.StandardLoggingHandler;
-
-import java.util.Map;
 
 public abstract class BasePipelineFactory extends ChannelInitializer<Channel> {
 

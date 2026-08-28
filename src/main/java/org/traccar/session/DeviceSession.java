@@ -17,13 +17,12 @@ package org.traccar.session;
 
 import io.netty.channel.Channel;
 import io.netty.handler.codec.http.HttpRequestDecoder;
-import org.traccar.BasePipelineFactory;
-import org.traccar.Protocol;
-import org.traccar.model.Command;
-
 import java.net.SocketAddress;
 import java.util.HashMap;
 import java.util.Map;
+import org.traccar.BasePipelineFactory;
+import org.traccar.Protocol;
+import org.traccar.model.Command;
 
 public class DeviceSession {
 

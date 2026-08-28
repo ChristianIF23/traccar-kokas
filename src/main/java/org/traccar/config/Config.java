@@ -17,8 +17,6 @@ package org.traccar.config;
 
 import com.google.common.annotations.VisibleForTesting;
 import com.google.inject.name.Named;
-import org.traccar.helper.Log;
-
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
 import java.io.FileInputStream;
@@ -28,6 +26,7 @@ import java.util.InvalidPropertiesFormatException;
 import java.util.Locale;
 import java.util.Objects;
 import java.util.Properties;
+import org.traccar.helper.Log;
 
 @Singleton
 public class Config {

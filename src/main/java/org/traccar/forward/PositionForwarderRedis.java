@@ -17,11 +17,10 @@ package org.traccar.forward;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import java.util.concurrent.CompletableFuture;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
 import redis.clients.jedis.Jedis;
-
-import java.util.concurrent.CompletableFuture;
 
 public class PositionForwarderRedis implements PositionForwarder {
 

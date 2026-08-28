@@ -15,12 +15,11 @@
  */
 package org.traccar.session.state;
 
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-
 import java.util.Date;
 import java.util.Deque;
 import java.util.List;
+import org.traccar.model.Event;
+import org.traccar.model.Position;
 
 public class NewMotionState {
 

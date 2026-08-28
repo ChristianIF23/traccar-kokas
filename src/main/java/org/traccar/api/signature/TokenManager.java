@@ -17,14 +17,6 @@ package org.traccar.api.signature;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.apache.commons.codec.binary.Base64;
-import org.traccar.model.RevokedToken;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
-
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
 import java.io.IOException;
@@ -32,6 +24,13 @@ import java.security.GeneralSecurityException;
 import java.security.SecureRandom;
 import java.util.Date;
 import java.util.concurrent.TimeUnit;
+import org.apache.commons.codec.binary.Base64;
+import org.traccar.model.RevokedToken;
+import org.traccar.storage.Storage;
+import org.traccar.storage.StorageException;
+import org.traccar.storage.query.Columns;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Request;
 
 @Singleton
 public class TokenManager {

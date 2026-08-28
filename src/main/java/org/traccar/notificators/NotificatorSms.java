@@ -18,6 +18,7 @@ package org.traccar.notificators;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
+import java.util.concurrent.CompletableFuture;
 import org.traccar.database.StatisticsManager;
 import org.traccar.model.Event;
 import org.traccar.model.Position;
@@ -25,8 +26,6 @@ import org.traccar.model.User;
 import org.traccar.notification.NotificationFormatter;
 import org.traccar.notification.NotificationMessage;
 import org.traccar.sms.SmsManager;
-
-import java.util.concurrent.CompletableFuture;
 
 @Singleton
 public class NotificatorSms extends Notificator {

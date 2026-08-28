@@ -15,6 +15,8 @@
  */
 package org.traccar.helper.model;
 
+import java.util.Date;
+import java.util.TimeZone;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
 import org.traccar.model.Server;
@@ -24,9 +26,6 @@ import org.traccar.storage.StorageException;
 import org.traccar.storage.query.Columns;
 import org.traccar.storage.query.Order;
 import org.traccar.storage.query.Request;
-
-import java.util.Date;
-import java.util.TimeZone;
 
 public final class UserUtil {
 

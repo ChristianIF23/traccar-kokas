@@ -15,10 +15,9 @@
  */
 package org.traccar.reports.model;
 
+import java.util.List;
 import org.traccar.model.Event;
 import org.traccar.model.Position;
-
-import java.util.List;
 
 public class CombinedReportItem {
 

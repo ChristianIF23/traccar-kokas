@@ -15,10 +15,9 @@
  */
 package org.traccar.mail;
 
-import org.traccar.model.User;
-
 import jakarta.mail.internet.MimeBodyPart;
 import java.util.concurrent.CompletableFuture;
+import org.traccar.model.User;
 
 public interface MailManager {
 

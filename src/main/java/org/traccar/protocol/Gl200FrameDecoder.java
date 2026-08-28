@@ -15,14 +15,12 @@
  */
 package org.traccar.protocol;
 
-import org.traccar.BaseFrameDecoder;
-
 import io.netty.buffer.ByteBuf;
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
-
 import java.nio.charset.StandardCharsets;
 import java.util.Set;
+import org.traccar.BaseFrameDecoder;
 
 public class Gl200FrameDecoder extends BaseFrameDecoder {
 

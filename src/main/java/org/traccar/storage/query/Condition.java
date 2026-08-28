@@ -15,9 +15,8 @@
  */
 package org.traccar.storage.query;
 
-import org.traccar.model.GroupedModel;
-
 import java.util.List;
+import org.traccar.model.GroupedModel;
 
 public interface Condition {
 

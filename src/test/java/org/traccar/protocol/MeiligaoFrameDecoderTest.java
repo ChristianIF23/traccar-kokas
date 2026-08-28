@@ -1,10 +1,10 @@
 package org.traccar.protocol;
 
-import org.junit.jupiter.api.Test;
-import org.traccar.ProtocolTest;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
+
+import org.junit.jupiter.api.Test;
+import org.traccar.ProtocolTest;
 
 public class MeiligaoFrameDecoderTest extends ProtocolTest {
 

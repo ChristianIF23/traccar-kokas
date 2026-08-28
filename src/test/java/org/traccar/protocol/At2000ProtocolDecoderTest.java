@@ -1,9 +1,9 @@
 package org.traccar.protocol;
 
+import static org.junit.jupiter.api.Assumptions.assumeTrue;
+
 import org.junit.jupiter.api.Test;
 import org.traccar.ProtocolTest;
-
-import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 public class At2000ProtocolDecoderTest extends ProtocolTest {
 

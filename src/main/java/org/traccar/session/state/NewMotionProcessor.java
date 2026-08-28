@@ -15,13 +15,12 @@
  */
 package org.traccar.session.state;
 
-import org.traccar.helper.DistanceCalculator;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-
 import java.util.ArrayList;
 import java.util.Deque;
 import java.util.List;
+import org.traccar.helper.DistanceCalculator;
+import org.traccar.model.Event;
+import org.traccar.model.Position;
 
 public final class NewMotionProcessor {
 

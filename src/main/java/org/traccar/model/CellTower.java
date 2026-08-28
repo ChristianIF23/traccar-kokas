@@ -16,10 +16,9 @@
 package org.traccar.model;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
+import java.util.Objects;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
-
-import java.util.Objects;
 
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public class CellTower {

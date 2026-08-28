@@ -18,10 +18,6 @@ package org.traccar;
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import io.netty.handler.codec.string.StringEncoder;
-import org.traccar.helper.DataConverter;
-import org.traccar.model.Command;
-import org.traccar.sms.SmsManager;
-
 import jakarta.annotation.Nullable;
 import jakarta.inject.Inject;
 import java.net.SocketAddress;
@@ -32,6 +28,9 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.Locale;
 import java.util.Set;
+import org.traccar.helper.DataConverter;
+import org.traccar.model.Command;
+import org.traccar.sms.SmsManager;
 
 public abstract class BaseProtocol implements Protocol {
 

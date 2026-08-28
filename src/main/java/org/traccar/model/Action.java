@@ -15,10 +15,9 @@
  */
 package org.traccar.model;
 
+import java.util.Date;
 import org.traccar.storage.QueryIgnore;
 import org.traccar.storage.StorageName;
-
-import java.util.Date;
 
 @StorageName("tc_actions")
 public class Action extends ExtendedModel {

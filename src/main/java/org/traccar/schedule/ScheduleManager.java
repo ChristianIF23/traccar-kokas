@@ -16,16 +16,14 @@
 package org.traccar.schedule;
 
 import com.google.inject.Injector;
-import org.traccar.LifecycleObject;
-
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.stream.Stream;
+import org.traccar.LifecycleObject;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
 
 @Singleton
 public class ScheduleManager implements LifecycleObject {

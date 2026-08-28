@@ -15,13 +15,12 @@
  */
 package org.traccar.storage;
 
-import org.traccar.model.BaseModel;
-import org.traccar.model.Permission;
-import org.traccar.storage.query.Request;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Stream;
+import org.traccar.model.BaseModel;
+import org.traccar.model.Permission;
+import org.traccar.storage.query.Request;
 
 public abstract class Storage {
 

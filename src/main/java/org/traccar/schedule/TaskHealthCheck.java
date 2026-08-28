@@ -17,16 +17,14 @@ package org.traccar.schedule;
 
 import com.sun.jna.Library;
 import com.sun.jna.Native;
+import jakarta.inject.Inject;
+import jakarta.ws.rs.client.Client;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.TimeUnit;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
-
-import jakarta.inject.Inject;
-import jakarta.ws.rs.client.Client;
-
-import java.util.concurrent.ScheduledExecutorService;
-import java.util.concurrent.TimeUnit;
 
 public class TaskHealthCheck implements ScheduleTask {
 

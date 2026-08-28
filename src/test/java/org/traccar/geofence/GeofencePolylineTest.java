@@ -1,14 +1,13 @@
 package org.traccar.geofence;
 
-import org.junit.jupiter.api.Test;
-import org.traccar.config.Config;
-
-import java.text.ParseException;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.Mockito.mock;
+
+import java.text.ParseException;
+import org.junit.jupiter.api.Test;
+import org.traccar.config.Config;
 
 public class GeofencePolylineTest {
 
@@ -45,7 +44,7 @@ public class GeofencePolylineTest {
         assertFalse(geofenceGeometry.containsPoint(56.83861, 60.60822));
 
     }
-    
+
     @Test
     public void testIntersectsPolyline() throws ParseException {
         GeofenceGeometry geofenceGeometry = new GeofencePolyline(

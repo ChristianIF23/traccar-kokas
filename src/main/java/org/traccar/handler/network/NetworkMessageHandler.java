@@ -21,9 +21,8 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelPromise;
 import io.netty.channel.socket.DatagramChannel;
 import io.netty.channel.socket.DatagramPacket;
-import org.traccar.NetworkMessage;
-
 import java.net.InetSocketAddress;
+import org.traccar.NetworkMessage;
 
 public class NetworkMessageHandler extends ChannelDuplexHandler {
 

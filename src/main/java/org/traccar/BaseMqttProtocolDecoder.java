@@ -22,9 +22,8 @@ import io.netty.handler.codec.mqtt.MqttMessage;
 import io.netty.handler.codec.mqtt.MqttMessageBuilders;
 import io.netty.handler.codec.mqtt.MqttPublishMessage;
 import io.netty.handler.codec.mqtt.MqttSubscribeMessage;
-import org.traccar.session.DeviceSession;
-
 import java.net.SocketAddress;
+import org.traccar.session.DeviceSession;
 
 public abstract class BaseMqttProtocolDecoder extends BaseProtocolDecoder {
 

@@ -16,13 +16,12 @@
  */
 package org.traccar.protocol;
 
+import java.util.Date;
 import org.traccar.Protocol;
 import org.traccar.StringProtocolEncoder;
 import org.traccar.config.Keys;
 import org.traccar.helper.model.AttributeUtil;
 import org.traccar.model.Command;
-
-import java.util.Date;
 
 public class H02ProtocolEncoder extends StringProtocolEncoder {
 

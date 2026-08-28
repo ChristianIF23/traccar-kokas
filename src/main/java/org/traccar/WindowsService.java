@@ -27,10 +27,9 @@ import com.sun.jna.platform.win32.Winsvc.SERVICE_MAIN_FUNCTION;
 import com.sun.jna.platform.win32.Winsvc.SERVICE_STATUS;
 import com.sun.jna.platform.win32.Winsvc.SERVICE_STATUS_HANDLE;
 import com.sun.jna.platform.win32.Winsvc.SERVICE_TABLE_ENTRY;
-import jnr.posix.POSIXFactory;
-
 import java.io.File;
 import java.net.URISyntaxException;
+import jnr.posix.POSIXFactory;
 
 public abstract class WindowsService {
 

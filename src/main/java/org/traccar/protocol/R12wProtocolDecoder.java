@@ -16,13 +16,12 @@
 package org.traccar.protocol;
 
 import io.netty.channel.Channel;
+import java.net.SocketAddress;
 import org.traccar.BaseProtocolDecoder;
-import org.traccar.session.DeviceSession;
 import org.traccar.NetworkMessage;
 import org.traccar.Protocol;
 import org.traccar.helper.Checksum;
-
-import java.net.SocketAddress;
+import org.traccar.session.DeviceSession;
 
 public class R12wProtocolDecoder extends BaseProtocolDecoder {
 

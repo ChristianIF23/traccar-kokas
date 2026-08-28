@@ -25,12 +25,11 @@ import io.netty.channel.socket.nio.NioDatagramChannel;
 import io.netty.channel.socket.nio.NioServerSocketChannel;
 import io.netty.handler.ssl.SslHandler;
 import io.netty.util.concurrent.GlobalEventExecutor;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-
+import java.net.InetSocketAddress;
 import javax.net.ssl.SSLContext;
 import javax.net.ssl.SSLEngine;
-import java.net.InetSocketAddress;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
 
 public abstract class TrackerServer implements TrackerConnector {
 

@@ -16,14 +16,6 @@
 package org.traccar.storage;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.ReflectionCache;
-import org.traccar.model.Permission;
-
-import javax.sql.DataSource;
 import java.lang.invoke.MethodHandle;
 import java.lang.reflect.Constructor;
 import java.sql.Connection;
@@ -46,6 +38,13 @@ import java.util.Spliterators;
 import java.util.function.Consumer;
 import java.util.stream.Stream;
 import java.util.stream.StreamSupport;
+import javax.sql.DataSource;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
+import org.traccar.helper.ReflectionCache;
+import org.traccar.model.Permission;
 
 public final class QueryBuilder implements AutoCloseable {
 
@@ -177,9 +176,9 @@ public final class QueryBuilder implements AutoCloseable {
                     setString(index, objectMapper.writeValueAsString(value));
                 }
             }
-        } catch (Throwable e) {
-            LOGGER.warn("Set object error", e);
-        }
+        } catch (Exception e) {
+    LOGGER.warn("Set object error", e);
+}
     }
 
     private interface ResultSetProcessor<T> {
@@ -277,9 +276,9 @@ public final class QueryBuilder implements AutoCloseable {
                                     for (ResultSetProcessor<T> processor : processors) {
                                         try {
                                             processor.process(object, retainedResultSet);
-                                        } catch (Throwable error) {
-                                            LOGGER.warn("Set property error", error);
-                                        }
+                                        } catch (Exception error) {
+                        LOGGER.warn("Set property error", error);
+                    }
                                     }
                                     action.accept(object);
                                     return true;

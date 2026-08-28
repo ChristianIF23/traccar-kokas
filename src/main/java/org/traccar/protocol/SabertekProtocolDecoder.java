@@ -17,8 +17,10 @@ package org.traccar.protocol;
 
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
+import java.net.SocketAddress;
+import java.util.Date;
+import java.util.regex.Pattern;
 import org.traccar.BaseProtocolDecoder;
-import org.traccar.session.DeviceSession;
 import org.traccar.NetworkMessage;
 import org.traccar.Protocol;
 import org.traccar.helper.BitUtil;
@@ -26,10 +28,7 @@ import org.traccar.helper.Parser;
 import org.traccar.helper.PatternBuilder;
 import org.traccar.helper.UnitsConverter;
 import org.traccar.model.Position;
-
-import java.net.SocketAddress;
-import java.util.Date;
-import java.util.regex.Pattern;
+import org.traccar.session.DeviceSession;
 
 public class SabertekProtocolDecoder extends BaseProtocolDecoder {
 

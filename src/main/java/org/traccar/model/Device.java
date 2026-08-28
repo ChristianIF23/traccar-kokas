@@ -16,10 +16,9 @@
 package org.traccar.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
+import java.util.Date;
 import org.traccar.storage.QueryIgnore;
 import org.traccar.storage.StorageName;
-
-import java.util.Date;
 
 @StorageName("tc_devices")
 public class Device extends GroupedModel implements Disableable, Schedulable {

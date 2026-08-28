@@ -19,9 +19,8 @@ import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
-import org.traccar.BaseFrameDecoder;
-
 import java.text.ParseException;
+import org.traccar.BaseFrameDecoder;
 
 public class Jt600FrameDecoder extends BaseFrameDecoder {
 

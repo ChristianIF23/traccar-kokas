@@ -1,12 +1,11 @@
 package org.traccar.geofence;
 
-import org.junit.jupiter.api.Test;
-
-import java.text.ParseException;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.text.ParseException;
+import org.junit.jupiter.api.Test;
 
 public class GeofenceCircleTest {
 

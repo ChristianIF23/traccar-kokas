@@ -16,14 +16,13 @@
  */
 package org.traccar.notificators;
 
+import java.util.concurrent.CompletableFuture;
 import org.traccar.model.Event;
 import org.traccar.model.Notification;
 import org.traccar.model.Position;
 import org.traccar.model.User;
 import org.traccar.notification.NotificationFormatter;
 import org.traccar.notification.NotificationMessage;
-
-import java.util.concurrent.CompletableFuture;
 
 public abstract class Notificator {
 

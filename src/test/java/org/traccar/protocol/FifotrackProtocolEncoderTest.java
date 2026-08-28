@@ -1,10 +1,10 @@
 package org.traccar.protocol;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 import org.junit.jupiter.api.Test;
 import org.traccar.ProtocolTest;
 import org.traccar.model.Command;
-
-import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class FifotrackProtocolEncoderTest extends ProtocolTest {
 

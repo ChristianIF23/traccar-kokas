@@ -18,9 +18,8 @@ package org.traccar.protocol;
 import io.netty.buffer.ByteBuf;
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
-import org.traccar.BaseFrameDecoder;
-
 import java.nio.charset.StandardCharsets;
+import org.traccar.BaseFrameDecoder;
 
 public class T57FrameDecoder extends BaseFrameDecoder {
 

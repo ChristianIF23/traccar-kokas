@@ -16,10 +16,6 @@
 package org.traccar.web;
 
 import com.google.inject.Provider;
-import org.traccar.api.security.PermissionsService;
-import org.traccar.model.Server;
-import org.traccar.storage.StorageException;
-
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
 import jakarta.servlet.Filter;
@@ -31,6 +27,9 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
+import org.traccar.api.security.PermissionsService;
+import org.traccar.model.Server;
+import org.traccar.storage.StorageException;
 
 @Singleton
 public class OverrideTextFilter implements Filter {

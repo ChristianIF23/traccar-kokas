@@ -1,9 +1,8 @@
 package org.traccar.command;
 
+import java.util.Collection;
 import org.traccar.model.Command;
 import org.traccar.model.Device;
-
-import java.util.Collection;
 
 public interface CommandSender {
     Collection<String> getSupportedCommands();

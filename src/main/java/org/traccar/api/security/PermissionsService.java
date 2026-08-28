@@ -16,6 +16,8 @@
 package org.traccar.api.security;
 
 import com.google.inject.servlet.RequestScoped;
+import jakarta.inject.Inject;
+import java.util.Objects;
 import org.traccar.model.BaseModel;
 import org.traccar.model.Calendar;
 import org.traccar.model.Command;
@@ -34,9 +36,6 @@ import org.traccar.storage.StorageException;
 import org.traccar.storage.query.Columns;
 import org.traccar.storage.query.Condition;
 import org.traccar.storage.query.Request;
-
-import jakarta.inject.Inject;
-import java.util.Objects;
 
 @RequestScoped
 public class PermissionsService {

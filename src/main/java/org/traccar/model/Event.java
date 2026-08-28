@@ -15,9 +15,8 @@
  */
 package org.traccar.model;
 
-import org.traccar.storage.StorageName;
-
 import java.util.Date;
+import org.traccar.storage.StorageName;
 
 @StorageName("tc_events")
 public class Event extends Message {

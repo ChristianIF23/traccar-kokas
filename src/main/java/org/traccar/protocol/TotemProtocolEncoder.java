@@ -16,12 +16,11 @@
  */
 package org.traccar.protocol;
 
-import org.traccar.StringProtocolEncoder;
-import org.traccar.model.Command;
-import org.traccar.Protocol;
-import org.traccar.helper.Checksum;
-
 import java.nio.charset.StandardCharsets;
+import org.traccar.Protocol;
+import org.traccar.StringProtocolEncoder;
+import org.traccar.helper.Checksum;
+import org.traccar.model.Command;
 
 public class TotemProtocolEncoder extends StringProtocolEncoder {
 

@@ -15,6 +15,10 @@
  */
 package org.traccar.helper.model;
 
+import java.util.Date;
+import java.util.List;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
 import org.traccar.model.BaseModel;
 import org.traccar.model.Device;
 import org.traccar.model.Position;
@@ -25,11 +29,6 @@ import org.traccar.storage.query.Columns;
 import org.traccar.storage.query.Condition;
 import org.traccar.storage.query.Order;
 import org.traccar.storage.query.Request;
-
-import java.util.Date;
-import java.util.List;
-import java.util.stream.Collectors;
-import java.util.stream.Stream;
 
 public final class PositionUtil {
 

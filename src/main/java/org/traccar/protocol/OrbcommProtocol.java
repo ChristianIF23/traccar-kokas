@@ -18,12 +18,11 @@ package org.traccar.protocol;
 import io.netty.handler.codec.http.HttpObjectAggregator;
 import io.netty.handler.codec.http.HttpRequestEncoder;
 import io.netty.handler.codec.http.HttpResponseDecoder;
+import jakarta.inject.Inject;
 import org.traccar.BaseProtocol;
 import org.traccar.PipelineBuilder;
 import org.traccar.TrackerClient;
 import org.traccar.config.Config;
-
-import jakarta.inject.Inject;
 
 public class OrbcommProtocol extends BaseProtocol {
 

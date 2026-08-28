@@ -24,6 +24,9 @@ import io.netty.handler.codec.http.HttpRequestDecoder;
 import io.netty.handler.timeout.IdleStateEvent;
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.traccar.BasePipelineFactory;
@@ -32,10 +35,6 @@ import org.traccar.config.Config;
 import org.traccar.config.Keys;
 import org.traccar.helper.NetworkUtil;
 import org.traccar.session.ConnectionManager;
-
-import java.util.Arrays;
-import java.util.HashSet;
-import java.util.Set;
 
 @Singleton
 @ChannelHandler.Sharable

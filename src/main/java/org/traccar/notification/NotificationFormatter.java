@@ -16,6 +16,8 @@
  */
 package org.traccar.notification;
 
+import jakarta.inject.Inject;
+import jakarta.inject.Singleton;
 import org.apache.velocity.VelocityContext;
 import org.traccar.database.LocaleManager;
 import org.traccar.helper.model.UserUtil;
@@ -29,9 +31,6 @@ import org.traccar.model.Position;
 import org.traccar.model.Server;
 import org.traccar.model.User;
 import org.traccar.session.cache.CacheManager;
-
-import jakarta.inject.Inject;
-import jakarta.inject.Singleton;
 
 @Singleton
 public class NotificationFormatter {

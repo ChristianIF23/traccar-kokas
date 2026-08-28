@@ -1,11 +1,11 @@
 package org.traccar.helper;
 
-import org.junit.jupiter.api.Test;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+import org.junit.jupiter.api.Test;
+
 public class BitBufferTest {
-    
+
     @Test
     public void test() {
         BitBuffer buffer = new BitBuffer();

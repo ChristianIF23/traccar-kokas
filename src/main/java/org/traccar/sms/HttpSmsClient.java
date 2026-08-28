@@ -17,12 +17,6 @@
 package org.traccar.sms;
 
 import com.fasterxml.jackson.core.io.JsonStringEncoder;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.DataConverter;
-import org.traccar.helper.WebHelper;
-import org.traccar.notification.MessageException;
-
 import jakarta.ws.rs.client.Client;
 import jakarta.ws.rs.client.Entity;
 import jakarta.ws.rs.client.Invocation;
@@ -31,6 +25,11 @@ import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 import java.util.concurrent.CompletableFuture;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
+import org.traccar.helper.DataConverter;
+import org.traccar.helper.WebHelper;
+import org.traccar.notification.MessageException;
 
 public class HttpSmsClient implements SmsManager {
 

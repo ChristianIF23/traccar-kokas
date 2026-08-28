@@ -15,12 +15,11 @@
  */
 package org.traccar.geolocation;
 
-import org.traccar.model.Network;
-
 import jakarta.json.JsonObject;
 import jakarta.ws.rs.client.Client;
 import jakarta.ws.rs.client.Entity;
 import jakarta.ws.rs.client.InvocationCallback;
+import org.traccar.model.Network;
 
 public class UniversalGeolocationProvider implements GeolocationProvider {
 

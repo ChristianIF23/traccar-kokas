@@ -16,16 +16,15 @@
  */
 package org.traccar.notificators;
 
+import jakarta.inject.Inject;
+import jakarta.inject.Singleton;
+import java.util.concurrent.CompletableFuture;
 import org.traccar.model.Event;
 import org.traccar.model.Notification;
 import org.traccar.model.Position;
 import org.traccar.model.User;
 import org.traccar.notification.NotificationFormatter;
 import org.traccar.session.ConnectionManager;
-
-import jakarta.inject.Inject;
-import jakarta.inject.Singleton;
-import java.util.concurrent.CompletableFuture;
 
 @Singleton
 public final class NotificatorWeb extends Notificator {

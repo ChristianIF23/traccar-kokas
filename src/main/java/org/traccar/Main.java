@@ -18,14 +18,6 @@ package org.traccar;
 import com.google.inject.Guice;
 import com.google.inject.Injector;
 import com.google.inject.ProvisionException;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.traccar.broadcast.BroadcastService;
-import org.traccar.schedule.ScheduleManager;
-import org.traccar.storage.DatabaseModule;
-import org.traccar.web.WebModule;
-import org.traccar.web.WebServer;
-
 import java.io.File;
 import java.lang.management.ManagementFactory;
 import java.lang.management.MemoryMXBean;
@@ -36,6 +28,13 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.ExecutorService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.traccar.broadcast.BroadcastService;
+import org.traccar.schedule.ScheduleManager;
+import org.traccar.storage.DatabaseModule;
+import org.traccar.web.WebModule;
+import org.traccar.web.WebServer;
 
 public final class Main {
 

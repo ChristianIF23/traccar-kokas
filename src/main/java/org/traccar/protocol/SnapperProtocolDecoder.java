@@ -20,6 +20,13 @@ import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import jakarta.json.Json;
 import jakarta.json.JsonObject;
+import java.io.StringReader;
+import java.net.SocketAddress;
+import java.nio.ByteBuffer;
+import java.nio.charset.StandardCharsets;
+import java.text.ParseException;
+import java.time.ZoneOffset;
+import java.time.format.DateTimeFormatter;
 import org.traccar.BaseProtocolDecoder;
 import org.traccar.NetworkMessage;
 import org.traccar.Protocol;
@@ -28,14 +35,6 @@ import org.traccar.helper.Checksum;
 import org.traccar.helper.DateUtil;
 import org.traccar.model.Position;
 import org.traccar.session.DeviceSession;
-
-import java.io.StringReader;
-import java.net.SocketAddress;
-import java.nio.ByteBuffer;
-import java.nio.charset.StandardCharsets;
-import java.text.ParseException;
-import java.time.ZoneOffset;
-import java.time.format.DateTimeFormatter;
 
 public class SnapperProtocolDecoder extends BaseProtocolDecoder {
 
@@ -187,7 +186,7 @@ public class SnapperProtocolDecoder extends BaseProtocolDecoder {
         return switch (type) {
             case MSG_SEND_EVENTS -> {
                 decodeEvents(position, buf);
-                getLastLocation(position, null); // TODO read timestamp
+                getLastLocation(position, null);
                 yield position;
             }
             case MSG_SEND_TECH_INFO -> {

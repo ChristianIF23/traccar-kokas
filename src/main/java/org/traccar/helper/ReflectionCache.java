@@ -15,8 +15,6 @@
  */
 package org.traccar.helper;
 
-import org.traccar.storage.QueryIgnore;
-
 import java.beans.Introspector;
 import java.lang.invoke.MethodHandle;
 import java.lang.invoke.MethodHandles;
@@ -27,6 +25,7 @@ import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
+import org.traccar.storage.QueryIgnore;
 
 public final class ReflectionCache {
 
