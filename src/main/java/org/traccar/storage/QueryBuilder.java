@@ -176,9 +176,12 @@ public final class QueryBuilder implements AutoCloseable {
                     setString(index, objectMapper.writeValueAsString(value));
                 }
             }
-        } catch (Exception e) {
-    LOGGER.warn("Set object error", e);
-}
+        } catch (Throwable e) {
+            if (e instanceof Error error) {
+                throw error;
+            }
+            LOGGER.warn("Set object error", e);
+        }
     }
 
     private interface ResultSetProcessor<T> {
@@ -276,9 +279,12 @@ public final class QueryBuilder implements AutoCloseable {
                                     for (ResultSetProcessor<T> processor : processors) {
                                         try {
                                             processor.process(object, retainedResultSet);
-                                        } catch (Exception error) {
-                        LOGGER.warn("Set property error", error);
-                    }
+                                        } catch (Throwable error) {
+                                            if (error instanceof Error exception) {
+                                                throw exception;
+                                            }
+                                            LOGGER.warn("Set property error", error);
+                                        }
                                     }
                                     action.accept(object);
                                     return true;

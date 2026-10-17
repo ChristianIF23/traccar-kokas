@@ -114,7 +114,10 @@ public class ComputedAttributesProvider {
                         }
                     }
                 }
-            } catch (Exception e) {
+            } catch (Throwable e) {
+                if (e instanceof Error error) {
+                    throw error;
+                }
                 LOGGER.warn("Attribute reflection error", e);
             }
         });
