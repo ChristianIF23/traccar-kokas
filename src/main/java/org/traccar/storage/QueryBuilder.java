@@ -177,11 +177,8 @@ public final class QueryBuilder implements AutoCloseable {
                 }
             }
         } catch (Throwable e) {
-            if (e instanceof Error error) {
-                throw error;
-            }
-            LOGGER.warn("Set object error", e);
-        }
+    LOGGER.warn("Set object error", e);
+}
     }
 
     private interface ResultSetProcessor<T> {
@@ -280,11 +277,8 @@ public final class QueryBuilder implements AutoCloseable {
                                         try {
                                             processor.process(object, retainedResultSet);
                                         } catch (Throwable error) {
-                                            if (error instanceof Error exception) {
-                                                throw exception;
-                                            }
-                                            LOGGER.warn("Set property error", error);
-                                        }
+                        LOGGER.warn("Set property error", error);
+                    }
                                     }
                                     action.accept(object);
                                     return true;

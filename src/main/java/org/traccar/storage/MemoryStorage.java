@@ -193,9 +193,6 @@ public class MemoryStorage extends Storage {
         try {
             return handle.invokeExact(object);
         } catch (Throwable e) {
-            if (e instanceof Error error) {
-                throw error;
-            }
             throw new RuntimeException(e);
         }
     }
@@ -240,9 +237,6 @@ public class MemoryStorage extends Storage {
                     setter.invokeExact(object, value);
                 }
             } catch (Throwable e) {
-                if (e instanceof Error error) {
-                    throw error;
-                }
                 throw new RuntimeException(e);
             }
         }

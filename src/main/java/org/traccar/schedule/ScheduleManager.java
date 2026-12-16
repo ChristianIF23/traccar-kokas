@@ -17,15 +17,14 @@ package org.traccar.schedule;
 
 import com.google.inject.Injector;
 import jakarta.inject.Inject;
-import jakarta.inject.Singleton;
-import java.util.concurrent.Executors;
-import java.util.concurrent.ScheduledExecutorService;
-import java.util.stream.Stream;
 import org.traccar.LifecycleObject;
 import org.traccar.config.Config;
 import org.traccar.config.Keys;
 
-@Singleton
+import java.util.concurrent.Executors;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.stream.Stream;
+
 public class ScheduleManager implements LifecycleObject {
 
     private final Injector injector;
@@ -50,6 +49,7 @@ public class ScheduleManager implements LifecycleObject {
                 TaskDeviceInactivityCheck.class,
                 TaskSessionTimeout.class,
                 TaskWebSocketKeepalive.class)
+                // TaskContinuousRecording.class)
                 .forEachOrdered(taskClass -> {
                     var task = injector.getInstance(taskClass);
                     if (task.multipleInstances() || !secondary) {

@@ -115,6 +115,7 @@ public class UserResource extends BaseObjectResource<User> {
                 if (UserUtil.isEmpty(storage)) {
                     entity.setAdministrator(true);
                 } else if (!permissionsService.getServer().getRegistration()) {
+                    // Cek izin registrasi dari pengaturan database server
                     throw new SecurityException("Registration disabled");
                 }
                 if (permissionsService.getServer().getBoolean(Keys.WEB_TOTP_FORCE.getKey())
