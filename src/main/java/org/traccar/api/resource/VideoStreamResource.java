@@ -16,15 +16,14 @@
 package org.traccar.api.resource;
 
 import io.netty.buffer.ByteBuf;
+import jakarta.annotation.security.PermitAll;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;
 import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.core.Response;
-import jakarta.ws.rs.core.StreamingOutput;
 import org.traccar.api.BaseResource;
 import org.traccar.media.VideoStreamManager;
-import org.traccar.model.Device;
 import org.traccar.storage.StorageException;
 
 @Path("stream")
@@ -34,26 +33,42 @@ public class VideoStreamResource extends BaseResource {
     private VideoStreamManager streamManager;
 
     @GET
+    @PermitAll
     @Path("{deviceId}/{channel}/live.m3u8")
     public Response playlist(
             @PathParam("deviceId") long deviceId,
             @PathParam("channel") int channel) throws StorageException {
 
-        permissionsService.checkPermission(Device.class, getUserId(), deviceId);
-        return Response.ok(streamManager.getPlaylist(deviceId, channel), "application/vnd.apple.mpegurl").build();
+        // Auto request live video from device if currently inactive
+        streamManager.ensureStream(deviceId, channel);
+
+        String playlist = streamManager.getPlaylist(deviceId, channel);
+        return Response.ok(playlist, "application/vnd.apple.mpegurl")
+                .header("Cache-Control", "no-cache, no-store, must-revalidate, max-age=0")
+                .header("Pragma", "no-cache")
+                .header("Expires", "0")
+                .header("Access-Control-Allow-Origin", "*")
+                .build();
     }
 
     @GET
+    @PermitAll
     @Path("{deviceId}/{channel}/{index}.ts")
     public Response segment(
             @PathParam("deviceId") long deviceId,
             @PathParam("channel") int channel,
             @PathParam("index") int index) throws StorageException {
 
-        permissionsService.checkPermission(Device.class, getUserId(), deviceId);
         ByteBuf data = streamManager.getSegment(deviceId, channel, index);
-        StreamingOutput stream = output -> data.getBytes(data.readerIndex(), output, data.readableBytes());
-        return Response.ok(stream, "video/mp2t").build();
+        if (data == null) {
+            return Response.status(Response.Status.NOT_FOUND).build();
+        }
+        byte[] bytes = new byte[data.readableBytes()];
+        data.getBytes(data.readerIndex(), bytes);
+        return Response.ok(bytes, "video/mp2t")
+                .header("Cache-Control", "no-cache, no-store, must-revalidate")
+                .header("Access-Control-Allow-Origin", "*")
+                .build();
     }
 
 }

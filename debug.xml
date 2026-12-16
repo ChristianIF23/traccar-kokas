@@ -11,6 +11,7 @@
     <entry key='geocoder.type'>pluscodes</entry>
 
     <entry key='media.path'>./target/media</entry>
+    <!-- Recording on hold: <entry key='media.recording.serverUrl'>http://187.77.120.189:7070</entry> -->
 
     <entry key='logger.console'>true</entry>
     <entry key='logger.queries'>false</entry>

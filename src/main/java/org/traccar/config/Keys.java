@@ -927,6 +927,15 @@ public final class Keys {
             32 * 1024 * 1024);
 
     /**
+     * URL of the external dashcam recording storage server. When set, completed HLS segments are forwarded to this
+     * server via HTTP POST for persistent recording and long-term storage. Leave empty to disable recording forwarding.
+     * Example: http://192.168.1.100:7070
+     */
+    public static final ConfigKey<String> MEDIA_RECORDING_SERVER_URL = new StringConfigKey(
+            "media.recording.serverUrl",
+            List.of(KeyType.CONFIG));
+
+    /**
      * Optional parameter to specify a network interface for the web interface to bind to. By default, the server will
      * bind to all available interfaces.
      */

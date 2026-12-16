@@ -15,6 +15,7 @@
  */
 package org.traccar.protocol;
 
+import io.netty.handler.timeout.IdleStateHandler;
 import jakarta.inject.Inject;
 import org.traccar.BaseProtocol;
 import org.traccar.PipelineBuilder;
@@ -28,6 +29,7 @@ public class Jt1078Protocol extends BaseProtocol {
         addServer(new TrackerServer(config, getName(), false) {
             @Override
             protected void addProtocolHandlers(PipelineBuilder pipeline, Config config) {
+                pipeline.addLast(new IdleStateHandler(20, 0, 0));
                 pipeline.addLast(new Jt1078FrameDecoder());
                 pipeline.addLast(new Jt1078ProtocolDecoder(Jt1078Protocol.this));
             }

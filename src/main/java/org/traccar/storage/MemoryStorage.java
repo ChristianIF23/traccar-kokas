@@ -192,7 +192,7 @@ public class MemoryStorage extends Storage {
         MethodHandle handle = ReflectionCache.getProperties(object.getClass(), "get").get(key).handle();
         try {
             return handle.invokeExact(object);
-        } catch (Exception e) {
+        } catch (Throwable e) {
             throw new RuntimeException(e);
         }
     }
@@ -236,7 +236,7 @@ public class MemoryStorage extends Storage {
                 for (Object object : items) {
                     setter.invokeExact(object, value);
                 }
-            } catch (Exception e) {
+            } catch (Throwable e) {
                 throw new RuntimeException(e);
             }
         }

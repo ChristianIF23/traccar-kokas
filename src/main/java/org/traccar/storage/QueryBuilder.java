@@ -176,7 +176,7 @@ public final class QueryBuilder implements AutoCloseable {
                     setString(index, objectMapper.writeValueAsString(value));
                 }
             }
-        } catch (Exception e) {
+        } catch (Throwable e) {
     LOGGER.warn("Set object error", e);
 }
     }
@@ -276,7 +276,7 @@ public final class QueryBuilder implements AutoCloseable {
                                     for (ResultSetProcessor<T> processor : processors) {
                                         try {
                                             processor.process(object, retainedResultSet);
-                                        } catch (Exception error) {
+                                        } catch (Throwable error) {
                         LOGGER.warn("Set property error", error);
                     }
                                     }

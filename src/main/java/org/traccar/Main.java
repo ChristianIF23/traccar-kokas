@@ -117,17 +117,25 @@ public final class Main {
             LOGGER.info("Version: {}", Main.class.getPackage().getImplementationVersion());
             LOGGER.info("Starting server...");
 
+            Thread.setDefaultUncaughtExceptionHandler((t, e) -> LOGGER.error("Thread exception", e));
+
             var services = new ArrayList<LifecycleObject>();
             for (var clazz : List.of(
                     ScheduleManager.class, ServerManager.class, WebServer.class, BroadcastService.class)) {
-                var service = injector.getInstance(clazz);
-                if (service != null) {
-                    service.start();
-                    services.add(service);
+                try {
+                    LOGGER.info("Initializing service: {}", clazz.getSimpleName());
+                    var service = injector.getInstance(clazz);
+                    if (service != null) {
+                        service.start();
+                        services.add(service);
+                        LOGGER.info("Service started: {}", clazz.getSimpleName());
+                    } else {
+                        LOGGER.info("Service skipped (null): {}", clazz.getSimpleName());
+                    }
+                } catch (Throwable t) {
+                    LOGGER.error("Failed to start service: " + clazz.getSimpleName(), t);
                 }
             }
-
-            Thread.setDefaultUncaughtExceptionHandler((t, e) -> LOGGER.error("Thread exception", e));
 
             Runtime.getRuntime().addShutdownHook(new Thread(() -> {
                 LOGGER.info("Stopping server...");
